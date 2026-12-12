@@ -1,0 +1,119 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+:root {
+  --bg: #111827;
+  --card: #1F2937;
+  --copper: #C87935;
+  --light-copper: #F0A45D;
+  --white: #F8F5F0;
+  --muted: #AEB8C6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background:
+    linear-gradient(
+      rgba(17, 24, 39, 0.82),
+      rgba(17, 24, 39, 0.88)
+    ),
+    url('/images/background.jpg') center center / cover fixed no-repeat;
+  color: var(--white);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+section {
+  padding: 100px 0;
+}
+
+.section-subtitle {
+  color: var(--copper);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 5vw, 48px);
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title span {
+  color: var(--light-copper);
+}
+
+.btn-primary,
+.btn-outline {
+  display: inline-block;
+  padding: 13px 27px;
+  border-radius: 6px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--copper);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--light-copper);
+  color: var(--bg);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 1px solid var(--copper);
+  color: var(--white);
+}
+
+.btn-outline:hover {
+  background: var(--copper);
+  color: #fff;
+}
+
+/* Smooth Scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
