@@ -122,13 +122,6 @@ function Contact() {
 
         </form>
 
-        <p className="contact-email">
-          Or email me directly:
-          <a href="mailto:farooqjan2876@gmail.com">
-            {' '}farooqjan2876@gmail.com
-          </a>
-        </p>
-
       </div>
     </section>
   )
